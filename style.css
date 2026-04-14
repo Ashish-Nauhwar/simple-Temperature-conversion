@@ -1,0 +1,56 @@
+body{
+    background-image: url("temp-image.jpg");
+    background-size: cover;
+    font-family: Arial,  sans-serif;
+}
+
+
+form button{
+    background-color: rgb(209, 233, 216);
+    height: 40px;
+    width: 80px;
+    transition: 0.3s ease;
+
+    
+}
+button:hover{
+    background-color: bisque;
+    transform: translateY(5px);
+
+}
+
+h1{
+    color: rgb(223, 243, 223);
+
+}
+form{
+    text-align: center;
+    box-shadow: 1px 1px 2px white;
+    max-width: 500px;
+    margin: auto; 
+    padding: 25px;
+    border-radius: 10px;
+
+    
+}
+
+#textbox{
+    width: 50%;
+    text-align: center;
+    font-size: 2em;
+    border-radius: 4px;
+    background-color: bisque;
+    border: none;
+   
+
+}
+
+label{
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+#result{
+    font-size:  1.75em;
+    font-weight: bold;
+}
